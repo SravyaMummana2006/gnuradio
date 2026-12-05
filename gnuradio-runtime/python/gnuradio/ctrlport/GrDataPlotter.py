@@ -12,8 +12,14 @@
 from gnuradio import gr
 from gnuradio import blocks
 from gnuradio import filter, fft
-from gnuradio.ctrlport.GNURadio import ControlPort
 import sys
+try:
+    from gnuradio.ctrlport.GNURadio import ControlPort
+except ModuleNotFoundError as e:
+    raise ImportError(
+        "ControlPort Thrift bindings (gnuradio.ctrlport.GNURadio) not found. "
+        "Rebuild GNU Radio with Thrift installed (ENABLE_CTRLPORT_THRIFT=ON)."
+    ) from e
 import time
 import struct
 
