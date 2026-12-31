@@ -142,7 +142,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: trellis.interleaver(block_b/bpsym,666)
+    value: trellis.interleaver(block_b//bpsym,666)
   states:
     bus_sink: false
     bus_source: false
@@ -758,11 +758,11 @@ blocks:
     affinity: ''
     alias: ''
     comment: ''
-    interleaver_size: interleaver.k()
+    interleaver_size: interleaver.K()
     maxoutbuf: '0'
     minoutbuf: '0'
     syms_per_block: '1'
-    table: interleaver.interleaver_indices()
+    table: interleaver.INTER()
     type: byte
     vlen: '1'
   states:
@@ -778,11 +778,11 @@ blocks:
     affinity: ''
     alias: ''
     comment: ''
-    interleaver_size: interleaver.k()
+    interleaver_size: interleaver.K()
     maxoutbuf: '0'
     minoutbuf: '0'
     syms_per_block: '1'
-    table: interleaver.deinterleaver_indices()
+    table: interleaver.DEINTER()
     type: byte
     vlen: '1'
   states:
@@ -798,11 +798,11 @@ blocks:
     affinity: ''
     alias: ''
     comment: ''
-    interleaver_size: interleaver.k()
+    interleaver_size: interleaver.K()
     maxoutbuf: '0'
     minoutbuf: '0'
     syms_per_block: fsm_o.O()
-    table: interleaver.deinterleaver_indices()
+    table: interleaver.DEINTER()
     type: float
     vlen: '1'
   states:
@@ -817,7 +817,7 @@ blocks:
   parameters:
     affinity: ''
     alias: ''
-    block_size: interleaver.k()
+    block_size: interleaver.K()
     comment: ''
     dim: tot_mod[0]
     i_final_state: '-1'
@@ -850,7 +850,7 @@ blocks:
     a_post_out: 'False'
     affinity: ''
     alias: ''
-    block_size: interleaver.k()
+    block_size: interleaver.K()
     comment: ''
     dim: tot_mod[0]
     final_state: '-1'
@@ -873,7 +873,7 @@ blocks:
   parameters:
     affinity: ''
     alias: ''
-    block_size: interleaver.k()
+    block_size: interleaver.K()
     comment: ''
     dim: tot_mod[0]
     final_state: '-1'
@@ -897,7 +897,7 @@ blocks:
   parameters:
     affinity: ''
     alias: ''
-    block_size: interleaver.k()
+    block_size: interleaver.K()
     comment: ''
     dim: '1'
     final_state: '-1'
@@ -921,7 +921,7 @@ blocks:
   parameters:
     affinity: ''
     alias: ''
-    block_size: interleaver.k()
+    block_size: interleaver.K()
     comment: ''
     final_state: '-1'
     fsm_args: fsm_o
